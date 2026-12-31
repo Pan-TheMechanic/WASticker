@@ -22,6 +22,10 @@ PACK_NEWYEAR = [
     "nsa_ny_2027.webp", "nsa_ny_assemble.webp", "nsa_ny_smash2027.webp",
     "nsa_ny_play_more.webp", "nsa_ny_cheers.webp", "nsa_ny_squad.webp",
     "nsa_ny_6am.webp", "nsa_ny_mvp2027.webp",
+    "nsa_ny_all_smash.webp", "nsa_ny_vote_now.webp", "nsa_ny_new_strings.webp",
+    "nsa_ny_zero_excuses.webp", "nsa_ny_welcome.webp", "nsa_ny_hall_of_fame.webp",
+    "nsa_ny_paid.webp", "nsa_ny_game_night.webp", "nsa_ny_weekend.webp",
+    "nsa_ny_see_you_2027.webp", "nsa_ny_final_rally.webp", "nsa_ny_court_open.webp",
 ]
 
 PACK_CANVA_CLUB = [
