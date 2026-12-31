@@ -38,8 +38,8 @@ jobs:
           gradle assembleDebug --no-daemon > build.log 2>&1
           RC=$?
           if [ $RC -ne 0 ]; then
-            echo "===== EXACT GRADLE ERROR SUMMARY ====="
-            grep -n -C 3 -E "^e: |FAILURE:|What went wrong:|Caused by:|ERROR:" build.log || tail -n 80 build.log
+            echo "===== EXACT KOTLIN / GRADLE ERROR ====="
+            grep -n -E "e: |\.kt:|FAILURE:|What went wrong:" build.log | head -n 40
             exit $RC
           fi
           tail -n 20 build.log
