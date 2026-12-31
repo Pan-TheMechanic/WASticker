@@ -123,7 +123,7 @@ class StickerEditorActivity : AppCompatActivity() {
             setPadding(0, 14, 0, 6)
         }
         val inputName = EditText(this).apply {
-            hint = "Name (e.g. PAN 07)"
+            setHint("Name (e.g. PAN 07)")
             setHintTextColor(Color.parseColor("#64748B"))
             setTextColor(Color.WHITE)
             setBackgroundColor(Color.parseColor("#112236"))
