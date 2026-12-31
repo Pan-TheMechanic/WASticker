@@ -13,7 +13,7 @@ import java.io.File
 class StickerContentProvider : ContentProvider() {
 
     companion object {
-        const val AUTHORITY = BuildConfig.CONTENT_PROVIDER_AUTHORITY
+        val AUTHORITY: String = BuildConfig.CONTENT_PROVIDER_AUTHORITY
         val AUTHORITY_URI: Uri = Uri.parse("content://$AUTHORITY")
 
         const val STICKER_PACK_IDENTIFIER_IN_QUERY = "sticker_pack_identifier"
