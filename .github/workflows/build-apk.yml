@@ -33,7 +33,16 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
-        run: gradle assembleDebug --no-daemon --stacktrace
+        run: |
+          set +e
+          gradle assembleDebug --no-daemon > build.log 2>&1
+          RC=$?
+          if [ $RC -ne 0 ]; then
+            echo "===== EXACT GRADLE ERROR SUMMARY ====="
+            grep -n -C 3 -E "^e: |FAILURE:|What went wrong:|Caused by:|ERROR:" build.log || tail -n 80 build.log
+            exit $RC
+          fi
+          tail -n 20 build.log
 
       - name: Upload NSA-Stickers APK artifact
         uses: actions/upload-artifact@v4
