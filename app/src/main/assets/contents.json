@@ -1,0 +1,459 @@
+{
+  "android_play_store_link": "",
+  "ios_app_store_link": "",
+  "sticker_packs": [
+    {
+      "identifier": "nsa_canva_club",
+      "name": "NSA Canva & Club Pack",
+      "publisher": "N\u00d8 STRINGS ATTACHED",
+      "tray_image_file": "tray_nsa_canva_club.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "animated_sticker_pack": false,
+      "stickers": [
+        {
+          "image_file": "canva_01_smash.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_02_shuttle_time.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_03_game_point.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_04_so_tired.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_05_overhead.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_06_net_shot.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_07_nice_shot.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_08_lets_go.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_09_hi_team.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_10_zzz.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_11_high_five.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_12_pan07.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_13_highfive_mm.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_14_good_morning.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_15_pay_dues.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "canva_16_10min_late.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_highfive_mm.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_highfive_bros.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_on_my_way.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_smashed.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_wake_up.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_10m_late.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_doubles.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_legend.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pay_dues.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_gg.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_brand_playfree.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_brand_club.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "nsa_greet_react",
+      "name": "NSA Greetings & Moods",
+      "publisher": "N\u00d8 STRINGS ATTACHED",
+      "tray_image_file": "tray_nsa_greet_react.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "animated_sticker_pack": false,
+      "stickers": [
+        {
+          "image_file": "nsa_greet_gm.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_greet_gn.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_greet_hello.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_greet_hbd.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_greet_6am.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_greet_welcome.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_lol.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_ok.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_boom.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_ouch.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_omg.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_what.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_nooo.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_deal.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_oops.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_thanks.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_nice.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_pop_go.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_happy.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_fired.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_tired.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_cry.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_proud.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_chill.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_shocked.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_emo_confused.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_brand_vibes.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_brand_court.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        }
+      ]
+    },
+    {
+      "identifier": "nsa_animated",
+      "name": "NSA Animated Pack",
+      "publisher": "N\u00d8 STRINGS ATTACHED",
+      "tray_image_file": "tray_nsa_animated.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "animated_sticker_pack": true,
+      "stickers": [
+        {
+          "image_file": "nsa_anim_boing.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_anim_smash.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_anim_hello.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        },
+        {
+          "image_file": "nsa_anim_mvp.webp",
+          "emojis": [
+            "\ud83c\udff8",
+            "\ud83d\udd25"
+          ]
+        }
+      ]
+    }
+  ]
+}
