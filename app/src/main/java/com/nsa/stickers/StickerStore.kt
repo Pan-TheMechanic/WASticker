@@ -3,11 +3,16 @@ package com.nsa.stickers
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.graphics.Color
+import android.net.Uri
 import android.os.Build
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.io.FileOutputStream
+import java.util.ArrayDeque
+import java.util.zip.ZipInputStream
+import kotlin.math.abs
 
 object StickerStore {
     const val CUSTOM_PACK_ID = "nsa_custom"
@@ -66,7 +71,6 @@ object StickerStore {
         } catch (_: Exception) {
         }
 
-        // Append user's dynamic custom pack
         val dir = customDir(context)
         val customFiles = dir.listFiles { f -> f.isFile && f.name.endsWith(".webp") }
             ?.sortedByDescending { it.lastModified() }
@@ -93,13 +97,18 @@ object StickerStore {
         return loadAllPacks(context).firstOrNull { it.identifier == id }
     }
 
-    fun saveCustomSticker(context: Context, bitmap: Bitmap): File {
+    fun saveCustomSticker(context: Context, bitmap: Bitmap, replaceFileName: String? = null): File {
         val scaled = if (bitmap.width != 512 || bitmap.height != 512) {
             Bitmap.createScaledBitmap(bitmap, 512, 512, true)
         } else bitmap
 
         val dir = customDir(context)
-        val file = File(dir, "custom_${System.currentTimeMillis()}.webp")
+        val targetName = if (!replaceFileName.isNullOrBlank() && replaceFileName.endsWith(".webp")) {
+            replaceFileName
+        } else {
+            "custom_${System.currentTimeMillis()}.webp"
+        }
+        val file = File(dir, targetName)
         val format = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             Bitmap.CompressFormat.WEBP_LOSSY
         } else {
@@ -114,7 +123,6 @@ object StickerStore {
             quality -= 10
         } while (file.length() > 98 * 1024 && quality >= 30)
 
-        // Ensure tray icon exists for custom pack
         val trayFile = File(dir, "tray_custom.png")
         if (!trayFile.exists()) {
             val tray = Bitmap.createScaledBitmap(scaled, 96, 96, true)
@@ -126,11 +134,100 @@ object StickerStore {
         return file
     }
 
+    fun importZipToCustomPack(context: Context, zipUri: Uri): Int {
+        var count = 0
+        try {
+            val currentCount = customDir(context).listFiles { f -> f.isFile && f.name.endsWith(".webp") }?.size ?: 0
+            val maxAdd = (30 - currentCount).coerceAtLeast(0)
+            if (maxAdd == 0) return -1
+
+            context.contentResolver.openInputStream(zipUri)?.use { raw ->
+                ZipInputStream(raw).use { zis ->
+                    var entry = zis.nextEntry
+                    while (entry != null && count < maxAdd) {
+                        val low = entry.name.lowercase()
+                        if (!entry.isDirectory && (low.endsWith(".png") || low.endsWith(".webp") || low.endsWith(".jpg") || low.endsWith(".jpeg"))) {
+                            val bytes = zis.readBytes()
+                            val bmp = BitmapFactory.decodeByteArray(bytes, 0, bytes.size)
+                            if (bmp != null) {
+                                saveCustomSticker(context, centerSquare512(bmp))
+                                count++
+                            }
+                        }
+                        zis.closeEntry()
+                        entry = zis.nextEntry
+                    }
+                }
+            }
+        } catch (_: Exception) {
+        }
+        return count
+    }
+
+    fun centerSquare512(bmp: Bitmap): Bitmap {
+        val size = minOf(bmp.width, bmp.height)
+        val x = (bmp.width - size) / 2
+        val y = (bmp.height - size) / 2
+        val sq = Bitmap.createBitmap(bmp, x, y, size, size)
+        return Bitmap.createScaledBitmap(sq, 512, 512, true)
+    }
+
+    fun removeLightBackground(src: Bitmap, tolerance: Int = 34): Bitmap {
+        val w = src.width
+        val h = src.height
+        val out = src.copy(Bitmap.Config.ARGB_8888, true)
+        val pixels = IntArray(w * h)
+        out.getPixels(pixels, 0, w, 0, 0, w, h)
+        val ref = pixels[0]
+        val r0 = Color.red(ref)
+        val g0 = Color.green(ref)
+        val b0 = Color.blue(ref)
+        val visited = BooleanArray(w * h)
+        val q = ArrayDeque<Int>()
+
+        fun similar(c: Int): Boolean {
+            if (Color.alpha(c) < 15) return true
+            return abs(Color.red(c) - r0) <= tolerance &&
+                abs(Color.green(c) - g0) <= tolerance &&
+                abs(Color.blue(c) - b0) <= tolerance
+        }
+
+        for (x in 0 until w) {
+            q.add(x); q.add((h - 1) * w + x)
+        }
+        for (y in 0 until h) {
+            q.add(y * w); q.add(y * w + (w - 1))
+        }
+        while (q.isNotEmpty()) {
+            val idx = q.poll() ?: continue
+            if (visited[idx]) continue
+            visited[idx] = true
+            if (!similar(pixels[idx])) continue
+            pixels[idx] = Color.TRANSPARENT
+            val x = idx % w
+            val y = idx / w
+            if (x > 0 && !visited[idx - 1]) q.add(idx - 1)
+            if (x < w - 1 && !visited[idx + 1]) q.add(idx + 1)
+            if (y > 0 && !visited[idx - w]) q.add(idx - w)
+            if (y < h - 1 && !visited[idx + w]) q.add(idx + w)
+        }
+        out.setPixels(pixels, 0, w, 0, 0, w, h)
+        return out
+    }
+
     fun deleteCustomSticker(context: Context, fileName: String): Boolean {
         val f = File(customDir(context), fileName)
         val ok = f.exists() && f.delete()
         if (ok) bumpCustomVersion(context)
         return ok
+    }
+
+    fun clearCustomPack(context: Context): Int {
+        val files = customDir(context).listFiles { f -> f.isFile && f.name.endsWith(".webp") } ?: return 0
+        var deleted = 0
+        for (f in files) if (f.delete()) deleted++
+        if (deleted > 0) bumpCustomVersion(context)
+        return deleted
     }
 
     fun loadStickerBitmap(context: Context, packId: String, fileName: String): Bitmap? {
