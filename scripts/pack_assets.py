@@ -18,6 +18,12 @@ MIPMAP_DIR = os.path.join(ROOT, "app", "src", "main", "res", "mipmap-xxhdpi")
 os.makedirs(ASSETS_DIR, exist_ok=True)
 os.makedirs(MIPMAP_DIR, exist_ok=True)
 
+PACK_NEWYEAR = [
+    "nsa_ny_2027.webp", "nsa_ny_assemble.webp", "nsa_ny_smash2027.webp",
+    "nsa_ny_play_more.webp", "nsa_ny_cheers.webp", "nsa_ny_squad.webp",
+    "nsa_ny_6am.webp", "nsa_ny_mvp2027.webp",
+]
+
 PACK_CANVA_CLUB = [
     "canva_01_smash.webp", "canva_02_shuttle_time.webp", "canva_03_game_point.webp",
     "canva_04_so_tired.webp", "canva_05_overhead.webp", "canva_06_net_shot.webp",
@@ -106,6 +112,7 @@ def main():
         print("Copied launcher icon -> mipmap-xxhdpi/ic_launcher.png")
 
     packs = [
+        build_pack("nsa_newyear_2027", "NSA New Year 2027", PACK_NEWYEAR, animated=False),
         build_pack("nsa_canva_club", "NSA Canva & Club Pack", PACK_CANVA_CLUB, animated=False),
         build_pack("nsa_greet_react", "NSA Greetings & Moods", PACK_GREET_REACT, animated=False),
         build_pack("nsa_animated", "NSA Animated Pack", PACK_ANIMATED, animated=True),

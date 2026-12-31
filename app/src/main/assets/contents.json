@@ -3,6 +3,73 @@
   "ios_app_store_link": "",
   "sticker_packs": [
     {
+      "identifier": "nsa_newyear_2027",
+      "name": "NSA New Year 2027",
+      "publisher": "N\u00d8 STRINGS ATTACHED",
+      "tray_image_file": "tray_nsa_newyear_2027.png",
+      "image_data_version": "1",
+      "avoid_cache": false,
+      "animated_sticker_pack": false,
+      "stickers": [
+        {
+          "image_file": "nsa_ny_2027.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_assemble.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_smash2027.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_play_more.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_cheers.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_squad.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_6am.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        },
+        {
+          "image_file": "nsa_ny_mvp2027.webp",
+          "emojis": [
+            "\ud83c\udf89",
+            "\ud83c\udff8"
+          ]
+        }
+      ]
+    },
+    {
       "identifier": "nsa_canva_club",
       "name": "NSA Canva & Club Pack",
       "publisher": "N\u00d8 STRINGS ATTACHED",
